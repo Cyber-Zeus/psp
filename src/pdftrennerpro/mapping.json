@@ -1,0 +1,847 @@
+{
+    "global_vars": {
+        "var1":{
+            "name": "kind",
+            "type": "global",
+            "find_in_document": "01_Hauptvertrag_IDkind",
+            "pattern": "ID:\\s*(\\d+)"
+        },
+        "var2":{
+            "name": "DATE",
+            "type": "local",
+            "find_in_document": "",
+            "pattern": "(\\d{1,2}[\\.,\\s]\\d{1,2}[\\.,\\s]\\d{2,4})"
+        }
+    },
+    "dokument_typen": {
+        "__FALLBACK__": {
+            "beschreibung": "Unbekannt_IDkind",
+            "seiten": [] 
+        },
+        "01_Hauptvertrag_IDkind": {
+            "beschreibung": "Referenz für 01_Hauptvertrag_ID40",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "personensorgeberechtigte(r)",
+                            "pos": [
+                                0.256,
+                                0.222
+                            ]
+                        },
+                        {
+                            "wort": "elternbeitragsvereinbarung",
+                            "pos": [
+                                0.504,
+                                0.603
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtungen",
+                            "pos": [
+                                0.239,
+                                0.635
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtung,",
+                            "pos": [
+                                0.54,
+                                0.713
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtung",
+                            "pos": [
+                                0.323,
+                                0.125
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "seite_nr": 2,
+                    "anker": [
+                        {
+                            "wort": "eltern/personensorgeberechtigte,",
+                            "pos": [
+                                0.54,
+                                0.757
+                            ]
+                        },
+                        {
+                            "wort": "eltern/personensorgeberechtigten",
+                            "pos": [
+                                0.52,
+                                0.802
+                            ]
+                        },
+                        {
+                            "wort": "eltern/personensorgeberechtigte",
+                            "pos": [
+                                0.678,
+                                0.732
+                            ]
+                        },
+                        {
+                            "wort": "früherkennungsuntersuchungen",
+                            "pos": [
+                                0.383,
+                                0.428
+                            ]
+                        },
+                        {
+                            "wort": "früherkennungsuntersuchungen",
+                            "pos": [
+                                0.406,
+                                0.449
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "seite_nr": 3,
+                    "anker": [
+                        {
+                            "wort": "eltern/personensorgeberechtigten.",
+                            "pos": [
+                                0.286,
+                                0.156
+                            ]
+                        },
+                        {
+                            "wort": "lebensmittelhygiene-verordnung",
+                            "pos": [
+                                0.364,
+                                0.612
+                            ]
+                        },
+                        {
+                            "wort": "personensorgeberechtigten)",
+                            "pos": [
+                                0.395,
+                                0.485
+                            ]
+                        },
+                        {
+                            "wort": "elternbeitragsvereinbarung",
+                            "pos": [
+                                0.239,
+                                0.549
+                            ]
+                        },
+                        {
+                            "wort": "medikamentenverabreichung",
+                            "pos": [
+                                0.246,
+                                0.713
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "02_Buchungsvereinbarung_IDkind_DATE": {
+            "beschreibung": "Referenz für 02_Buchungsvereinbarung_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "elternbeitragsvereinbarung",
+                            "pos": [
+                                0.198,
+                                0.773
+                            ]
+                        },
+                        {
+                            "wort": "personensorgeberechtigten)",
+                            "pos": [
+                                0.375,
+                                0.848
+                            ]
+                        },
+                        {
+                            "wort": "buchungszeitkategorie:",
+                            "pos": [
+                                0.189,
+                                0.353
+                            ]
+                        },
+                        {
+                            "wort": "buchungsvereinbarung",
+                            "pos": [
+                                0.251,
+                                0.108
+                            ]
+                        },
+                        {
+                            "wort": "buchungsvereinbarung",
+                            "pos": [
+                                0.246,
+                                0.139
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "03_Beitragsvereinbarung_IDkind_DATE": {
+            "beschreibung": "Referenz für 03_Beitragsvereinbarung_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "sepa-lastschrift-mandatsreferenz:",
+                            "pos": [
+                                0.283,
+                                0.633
+                            ]
+                        },
+                        {
+                            "wort": "gläubiger-identifikationsnummer:",
+                            "pos": [
+                                0.276,
+                                0.646
+                            ]
+                        },
+                        {
+                            "wort": "(sepa-)bankeinzugsverfahren",
+                            "pos": [
+                                0.702,
+                                0.57
+                            ]
+                        },
+                        {
+                            "wort": "elternbeitragsvereinbarung",
+                            "pos": [
+                                0.269,
+                                0.107
+                            ]
+                        },
+                        {
+                            "wort": "elternbeitragsvereinbarung",
+                            "pos": [
+                                0.253,
+                                0.138
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "04_Einwilligung_Zecken_IDkind": {
+            "beschreibung": "Referenz für 04_Einwilligung_Zecken_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "gemeindeunfallversicherungs-",
+                            "pos": [
+                                0.259,
+                                0.294
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigten",
+                            "pos": [
+                                0.666,
+                                0.349
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigten",
+                            "pos": [
+                                0.393,
+                                0.474
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigten",
+                            "pos": [
+                                0.538,
+                                0.588
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigten",
+                            "pos": [
+                                0.538,
+                                0.696
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "05_Einwilligung_Datenschutz_Instagram_Facebook_IDkind": {
+            "beschreibung": "Referenz für 05_Einwilligung_Datenschutz_Instagram_Facebook_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "erziehungsberechtigte/als",
+                            "pos": [
+                                0.259,
+                                0.403
+                            ]
+                        },
+                        {
+                            "wort": "betreuungsverhältnisses",
+                            "pos": [
+                                0.383,
+                                0.434
+                            ]
+                        },
+                        {
+                            "wort": "einwilligungserklärung",
+                            "pos": [
+                                0.288,
+                                0.104
+                            ]
+                        },
+                        {
+                            "wort": "kunst-urheber-gesetz).",
+                            "pos": [
+                                0.498,
+                                0.31
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigter",
+                            "pos": [
+                                0.445,
+                                0.403
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "07_Nachweis_Masernschutz_IDkind": {
+            "beschreibung": "Referenz für 07_Nachweis_Masernschutz_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "erlangung/vervollständigung",
+                            "pos": [
+                                0.478,
+                                0.436
+                            ]
+                        },
+                        {
+                            "wort": "erlangung/vervollständigung",
+                            "pos": [
+                                0.478,
+                                0.507
+                            ]
+                        },
+                        {
+                            "wort": "erlangung/vervollständigung",
+                            "pos": [
+                                0.478,
+                                0.646
+                            ]
+                        },
+                        {
+                            "wort": "personensorgeberechtigten",
+                            "pos": [
+                                0.328,
+                                0.201
+                            ]
+                        },
+                        {
+                            "wort": "infektionsschutzgesetz",
+                            "pos": [
+                                0.24,
+                                0.119
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "seite_nr": 2,
+                    "anker": [
+                        {
+                            "wort": "nfoqwalkdindergarten-eiselfing.n",
+                            "pos": [
+                                0.832,
+                                0.609
+                            ]
+                        },
+                        {
+                            "wort": "gemeinschaftseinrichtungen",
+                            "pos": [
+                                0.429,
+                                0.717
+                            ]
+                        },
+                        {
+                            "wort": "gemeinschaftseinrichtungen",
+                            "pos": [
+                                0.716,
+                                0.791
+                            ]
+                        },
+                        {
+                            "wort": "gemeinschaftseinrichtungen",
+                            "pos": [
+                                0.834,
+                                0.85
+                            ]
+                        },
+                        {
+                            "wort": "ausbildungseinrichtungen).",
+                            "pos": [
+                                0.765,
+                                0.859
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "08_Nachweis_Einsicht_UHeft_IDkind": {
+            "beschreibung": "Referenz für 08_Nachweis_Einsicht_UHeft_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "früherkennungsuntersuchungen",
+                            "pos": [
+                                0.624,
+                                0.179
+                            ]
+                        },
+                        {
+                            "wort": "früherkennungsuntersuchung",
+                            "pos": [
+                                0.6,
+                                0.251
+                            ]
+                        },
+                        {
+                            "wort": "früherkennungsuntersuchung",
+                            "pos": [
+                                0.383,
+                                0.295
+                            ]
+                        },
+                        {
+                            "wort": "früherkennungsuntersuchung",
+                            "pos": [
+                                0.399,
+                                0.456
+                            ]
+                        },
+                        {
+                            "wort": "früherkennungsuntersuchung",
+                            "pos": [
+                                0.72,
+                                0.543
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "09_Einwilligung_Dialog_Schule_IDkind": {
+            "beschreibung": "Referenz für 09_Einwilligung_Dialog_Schule_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "erziehungsberechtigten",
+                            "pos": [
+                                0.386,
+                                0.092
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtung",
+                            "pos": [
+                                0.469,
+                                0.109
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtung",
+                            "pos": [
+                                0.289,
+                                0.136
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtung",
+                            "pos": [
+                                0.493,
+                                0.246
+                            ]
+                        },
+                        {
+                            "wort": "entwicklungsprozesse",
+                            "pos": [
+                                0.517,
+                                0.259
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "seite_nr": 2,
+                    "anker": [
+                        {
+                            "wort": "kooperationsansprechpartners/in)",
+                            "pos": [
+                                0.582,
+                                0.51
+                            ]
+                        },
+                        {
+                            "wort": "kooperationsansprechpartner/in,",
+                            "pos": [
+                                0.681,
+                                0.123
+                            ]
+                        },
+                        {
+                            "wort": "personensorgeberechtigten",
+                            "pos": [
+                                0.715,
+                                0.601
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtung:",
+                            "pos": [
+                                0.208,
+                                0.476
+                            ]
+                        },
+                        {
+                            "wort": "einwilligungserklärung.",
+                            "pos": [
+                                0.454,
+                                0.56
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "seite_nr": 3,
+                    "anker": [
+                        {
+                            "wort": "kooperationsansprechpartners/in",
+                            "pos": [
+                                0.725,
+                                0.539
+                            ]
+                        },
+                        {
+                            "wort": "kooperationsansprechpartners/in",
+                            "pos": [
+                                0.725,
+                                0.578
+                            ]
+                        },
+                        {
+                            "wort": "entwicklungsfortschritte;",
+                            "pos": [
+                                0.211,
+                                0.304
+                            ]
+                        },
+                        {
+                            "wort": "personensorgeberechtigten",
+                            "pos": [
+                                0.736,
+                                0.771
+                            ]
+                        },
+                        {
+                            "wort": "hausaufgabenerledigung)",
+                            "pos": [
+                                0.218,
+                                0.319
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "10_Verschwiegenheitserklaerung_Mitarbeitender_Eltern_IDkind": {
+            "beschreibung": "Referenz für 10_Verschwiegenheitserklaerung_Mitarbeitender_Eltern_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "sozialdatenschutzbestimmungen",
+                            "pos": [
+                                0.627,
+                                0.2
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtungen,",
+                            "pos": [
+                                0.474,
+                                0.42
+                            ]
+                        },
+                        {
+                            "wort": "kindertageseinrichtungen",
+                            "pos": [
+                                0.217,
+                                0.148
+                            ]
+                        },
+                        {
+                            "wort": "verschwiegenheitspflicht",
+                            "pos": [
+                                0.623,
+                                0.491
+                            ]
+                        },
+                        {
+                            "wort": "datenschutzrechtlichen",
+                            "pos": [
+                                0.284,
+                                0.22
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "11_SEPA_Lastschriftmandat_IDkind": {
+            "beschreibung": "Referenz für 11_SEPA_Lastschriftmandat_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "des/deskontoinhabers/kontoinhaberin",
+                            "pos": [
+                                0.715,
+                                0.819
+                            ]
+                        },
+                        {
+                            "wort": "gläubiger-identifikationsnummer",
+                            "pos": [
+                                0.247,
+                                0.295
+                            ]
+                        },
+                        {
+                            "wort": "sepa-lastschriftmandat",
+                            "pos": [
+                                0.274,
+                                0.107
+                            ]
+                        },
+                        {
+                            "wort": "sepa-lastschriftmandat",
+                            "pos": [
+                                0.294,
+                                0.376
+                            ]
+                        },
+                        {
+                            "wort": "personenberechtigt(e)",
+                            "pos": [
+                                0.528,
+                                0.39
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "13_Haftungsausschuss_IDkind": {
+            "beschreibung": "Referenz für 13_Haftungsausschuss_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "verkehrssicherungspflichten",
+                            "pos": [
+                                0.553,
+                                0.563
+                            ]
+                        },
+                        {
+                            "wort": "verkehrssicherungspflicht",
+                            "pos": [
+                                0.463,
+                                0.595
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigte/r",
+                            "pos": [
+                                0.363,
+                                0.498
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigten",
+                            "pos": [
+                                0.293,
+                                0.723
+                            ]
+                        },
+                        {
+                            "wort": "erziehungsberechtigten",
+                            "pos": [
+                                0.674,
+                                0.848
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "14_Sorgerechtsnachweis_IDkind": {
+            "beschreibung": "Referenz für 14_Sorgerechtsnachweis_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "jugendamtgeführten-sorgeregisters",
+                            "pos": [
+                                0.75,
+                                0.673
+                            ]
+                        },
+                        {
+                            "wort": "beistandschaften@lra-rosenheim.d",
+                            "pos": [
+                                0.751,
+                                0.152
+                            ]
+                        },
+                        {
+                            "wort": "poststelle@lra-rosenheim.de",
+                            "pos": [
+                                0.196,
+                                0.96
+                            ]
+                        },
+                        {
+                            "wort": "www.landkreis-rosenheim.de",
+                            "pos": [
+                                0.196,
+                                0.968
+                            ]
+                        },
+                        {
+                            "wort": "staatsangehörigkeit",
+                            "pos": [
+                                0.816,
+                                0.508
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        "15_Beobachtung_NAMEBOGEN_IDkind_DATE": {
+            "beschreibung": "Referenz für 15_Beobachtung_NAMEBOGEN_IDkind",
+            "seiten": [
+                {
+                    "seite_nr": 1,
+                    "anker": [
+                        {
+                            "wort": "kindertageseinrichtungen",
+                            "pos": [
+                                0.47,
+                                0.589
+                            ]
+                        },
+                        {
+                            "wort": "sprachentwicklung",
+                            "pos": [
+                                0.434,
+                                0.316
+                            ]
+                        },
+                        {
+                            "wort": "beobachtungsbogen",
+                            "pos": [
+                                0.228,
+                                0.59
+                            ]
+                        },
+                        {
+                            "wort": "deutschsprachig",
+                            "pos": [
+                                0.539,
+                                0.337
+                            ]
+                        },
+                        {
+                            "wort": "staatsinstitut",
+                            "pos": [
+                                0.823,
+                                0.883
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "seite_nr": 2,
+                    "anker": [
+                        {
+                            "wort": "usboqsbunysegoag",
+                            "pos": [
+                                0.1,
+                                0.542
+                            ]
+                        },
+                        {
+                            "wort": "beyjeuspebuspuiy",
+                            "pos": [
+                                -0.204,
+                                0.258
+                            ]
+                        },
+                        {
+                            "wort": "unzusijsaypun",
+                            "pos": [
+                                -0.207,
+                                0.389
+                            ]
+                        },
+                        {
+                            "wort": "1bobepedynu4",
+                            "pos": [
+                                0.163,
+                                0.569
+                            ]
+                        },
+                        {
+                            "wort": "mnynsulspegs",
+                            "pos": [
+                                0.16,
+                                0.677
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
